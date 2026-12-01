@@ -1941,5 +1941,8 @@
  },
  "conf|1998|Decentralized Air Traffic Management Systems: Performance and Fault Tolerance": {
   "doi": "10.1016/s1474-6670(17)40038-3"
+ },
+ "conf|2026|Heterogeneous Robot Collaboration in Unstructured Environments with Grounded Generative Intelligence": {
+  "doi": "10.1109/iros61738.2026.11777585"
  }
 }

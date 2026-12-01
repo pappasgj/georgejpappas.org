@@ -1,1 +1,19 @@
-[]
+[
+ {
+  "row": [
+   "O1",
+   "journal",
+   2026,
+   "S. C. Anand, A. T. Nguyen and ",
+   "",
+   "Attack Detection using Time Series Foundation Models",
+   "IEEE Control Systems Letters, pp. 1–1, 2026",
+   "10.1109/lcsys.2026.3749300",
+   ""
+  ],
+  "bib": "@article{Anand_2026, title={Attack Detection using Time Series Foundation Models}, ISSN={2475-1456}, url={http://dx.doi.org/10.1109/lcsys.2026.3749300}, DOI={10.1109/lcsys.2026.3749300}, journal={IEEE Control Systems Letters}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Anand, Sribalaji C. and Nguyen, Anh Tung and Pappas, George J.}, year={2026}, pages={1–1} }",
+  "added": "2026-12-01",
+  "venue": "IEEE Control Systems Letters",
+  "after": "pp. 1–1, 2026"
+ }
+]
