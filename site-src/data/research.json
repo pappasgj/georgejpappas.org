@@ -66,7 +66,10 @@
      "id": "C413",
      "label": "PRISM: on-device language models for robot planning"
     }
-   ]
+   ],
+   "descLinks": {
+    "PhysicalHarm": "https://physicalharm.pages.dev/"
+   }
   },
   {
    "short": "Trustworthy AI",
@@ -390,16 +393,6 @@
    "dates": "2025–present",
    "areas": [
     1,
-    0
-   ]
-  },
-  {
-   "sponsor": "Coefficient Giving",
-   "title": "PhysicalHarm: Safety Testing Embodied AI",
-   "url": "https://physicalharm.pages.dev/",
-   "role": "PIs: G. J. Pappas, H. Hassani",
-   "dates": "2026–present",
-   "areas": [
     0
    ]
   },

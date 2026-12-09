@@ -340,7 +340,14 @@ def ctx_research():
                 if not item["titleLink"]:
                     item.update(titleUrl=item["pdf"], titleLink=True, showScholar=False)
             papers.append(item)
-        areas.append(dict(a, index=i, first=i == 0, hidden=i != 0, selected="true" if i == 0 else "false",
+        parts, rest = [], a["desc"]
+        for word, url in (a.get("descLinks") or {}).items():
+            before, found, rest = rest.partition(word)
+            if not found:
+                raise SystemExit("descLinks word not in description: " + word)
+            parts += [{"text": before, "isText": True}, {"text": word, "url": url, "isLink": True}]
+        parts.append({"text": rest, "isText": True})
+        areas.append(dict(a, descParts=[x for x in parts if x["text"]], index=i, first=i == 0, hidden=i != 0, selected="true" if i == 0 else "false",
                           projects=projects, hasProjects=bool(projects), press=coverage, hasPress=bool(coverage),
                           videos=videos, hasVideos=bool(videos), hasSide=bool(coverage or videos), hasImg=bool(a.get("img")),
                           noImg=not a.get("img"), papers=papers))
