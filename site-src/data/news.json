@@ -30,6 +30,17 @@
  ],
  "items": [
   {
+   "k": 202612,
+   "date": "Dec 8, 2026",
+   "kind": "press",
+   "text": "Penn Engineering: When Words Become Actions: Penn Engineers Test the Safety of AI-Powered Robots",
+   "note": "Coverage of PhysicalHarm, a physics-simulation safety benchmark for AI models that control robots, from the Pappas and Hassani labs.",
+   "url": "https://www.engineering.upenn.edu/stories/when-words-become-actions-penn-engineers-test-the-safety-of-ai-powered-robots/",
+   "areas": [
+    "safe-physical-ai"
+   ]
+  },
+  {
    "k": 202611,
    "date": "Nov 9, 2026",
    "kind": "press",
