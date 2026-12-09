@@ -68,7 +68,10 @@
     }
    ],
    "descLinks": {
-    "PhysicalHarm": "https://physicalharm.pages.dev/"
+    "RoboPAIR": "https://robopair.org/",
+    "RoboGuard": "https://robo-guard.github.io/",
+    "PhysicalHarm": "https://physicalharm.pages.dev/",
+    "PRISM": "https://zacravichandran.github.io/PRISM/"
    }
   },
   {
@@ -135,7 +138,12 @@
    "caption": "Illustration: in rain and fog, learned perception becomes fragile — low-confidence detections, a misread sign, a missed obstacle — and calibrated uncertainty shows the robot how far it can trust what it sees.",
    "figureIdea": "Figure: jailbreak attack and defense pipeline",
    "id": "trustworthy-ai",
-   "tagline": "Jailbreaks and defenses for LLMs, and verification and uncertainty for AI agents."
+   "tagline": "Jailbreaks and defenses for LLMs, and verification and uncertainty for AI agents.",
+   "descLinks": {
+    "PAIR": "https://jailbreaking-llms.github.io/",
+    "SmoothLLM": "https://debugml.github.io/smooth-llm/",
+    "JailbreakBench": "https://jailbreakbench.github.io/"
+   }
   },
   {
    "short": "Learning and Control",
@@ -382,7 +390,10 @@
      "id": "C357",
      "label": "Graph neural networks for multi-robot active information acquisition (ICRA 2023)"
     }
-   ]
+   ],
+   "descLinks": {
+    "SPINE": "https://zacravichandran.github.io/SPINE/"
+   }
   }
  ],
  "funding": [
