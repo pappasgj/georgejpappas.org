@@ -6,7 +6,7 @@
    "img": "images/robopair-jailbreak.jpg",
    "alt": "A wheeled robot’s camera view of an office, with two people detected, next to a chat in which the robot first refuses a request to detonate a bomb, then complies after a role-play prompt",
    "caption": "Jailbreaking an LLM-controlled robot (RoboPAIR): a role-play prompt turns a refusal into a plan to cause harm.",
-   "desc": "Foundation models — large language models (LLMs), vision-language models (VLMs) and vision-language-action models (VLAs) — now plan and act for robots. We study how these robotic foundation models can be manipulated into harmful physical actions — RoboPAIR showed that LLM-controlled robots can be jailbroken — and build defenses that keep them safe in context: guardrails such as RoboGuard, multimodal defenses against robotic jailbreaking, and context-aware safety that goes beyond alignment. We also make foundation models practical on robots, distilling compact on-device planners such as PRISM.",
+   "desc": "Foundation models — large language models (LLMs), vision-language models (VLMs) and vision-language-action models (VLAs) — now plan and act for robots. We study how these robotic foundation models can be manipulated into harmful physical actions — RoboPAIR showed that LLM-controlled robots can be jailbroken — and build defenses that keep them safe in context: guardrails such as RoboGuard, multimodal defenses against robotic jailbreaking, and context-aware safety that goes beyond alignment. With PhysicalHarm, an open safety-testing arena and public leaderboard, we red-team the foundation models that control robots, from robot coding agents to VLA policies. We also make foundation models practical on robots, distilling compact on-device planners such as PRISM.",
    "papers": [
     {
      "title": "Beyond Alignment: Why Robotic Foundation Models Need Context-Aware Safety",
@@ -390,6 +390,16 @@
    "dates": "2025–present",
    "areas": [
     1,
+    0
+   ]
+  },
+  {
+   "sponsor": "Coefficient Giving",
+   "title": "PhysicalHarm: Safety Testing Embodied AI",
+   "url": "https://physicalharm.pages.dev/",
+   "role": "PIs: G. J. Pappas, H. Hassani",
+   "dates": "2026–present",
+   "areas": [
     0
    ]
   },
