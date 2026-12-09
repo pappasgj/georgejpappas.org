@@ -41,6 +41,17 @@
    ]
   },
   {
+   "k": 202612,
+   "date": "Dec 7, 2026",
+   "kind": "press",
+   "text": "TechTarget: Export Controls Expose US Robotics' Hardware Dependency on China",
+   "note": "Interview on the CCC white paper Securing the Robotics Supply Chain and the need for research on robot hardware such as actuators, sensors and grippers.",
+   "url": "https://www.techtarget.com/news/export-controls-expose-us-robotics-hardware-dependency-on-china/876572/",
+   "areas": [
+    "safe-physical-ai"
+   ]
+  },
+  {
    "k": 202611,
    "date": "Nov 9, 2026",
    "kind": "press",
