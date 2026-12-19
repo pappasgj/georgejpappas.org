@@ -23,8 +23,8 @@ echo "== Site"
 python3 tools/build_site.py
 
 if [ -f cv/resume_web.pdf ] && command -v pdftotext >/dev/null 2>&1; then
-  if pdftotext cv/resume_web.pdf - | grep -qi "bode"; then
-    echo "STOP: cv/resume_web.pdf mentions the Bode Prize. Rebuild the web CV before pushing." >&2
+  if pdftotext cv/resume_web.pdf - | grep -qiE "\\\$ ?[0-9]|Google Scholar|Invention Disclosure"; then
+    echo "STOP: cv/resume_web.pdf has a dollar amount, citation count or invention disclosure. Rebuild the web CV before pushing." >&2
     exit 1
   fi
 fi
