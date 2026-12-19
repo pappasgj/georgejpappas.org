@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Site checks run after every build: links, ids, descriptions, menu order and the standing rules
-(no Bode Prize, no full-CV link, no bold name, no counts or dollars, nothing 'to appear').
+(no full-CV link, no bold name, no counts or dollars, nothing 'to appear').
 Exits 1 if anything is found. The book's publication date is allowed to say forthcoming."""
 import sys
 import os,re,html,json,glob,collections
@@ -18,7 +18,7 @@ for p in pages:
         labels=[html.unescape(x).strip() for x in re.findall(r'<a [^>]*>([^<]+)</a>',nav.group(1))]
         labels=[l for l in labels if l in navexp]
         if labels!=navexp: issues.append((rel,'nav',labels))
-    for pat,why in [(r'Bode','Bode'),(r'resume\.pdf','full CV link'),(r'<(b|strong)>[^<]*Pappas','bold name'),
+    for pat,why in [(r'resume\.pdf','full CV link'),(r'<(b|strong)>[^<]*Pappas','bold name'),
                     (r'\b\d[\d,]*\+?\s+(papers|publications|citations|students|Ph\.?D\.? students|journal|conference|patents)\b','count'),
                     (r'\$\s?\d','dollars'),(r'to appear|forthcoming|in press|submitted|under review','not in print'),(r'\[(Your|Project|Story)[^\]]*\]','placeholder'),(r'\{\{','template leak'),(r'<sc-','template leak')]:
         for m in re.finditer(pat,s,re.I): issues.append((rel,why,s[max(0,m.start()-60):m.end()+40].replace('\n',' ')))

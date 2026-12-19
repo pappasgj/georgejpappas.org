@@ -31,6 +31,14 @@
  "items": [
   {
    "k": 202612,
+   "date": "Dec 18, 2026",
+   "kind": "press",
+   "text": "Penn Engineering: George Pappas to Receive IEEE Control Systems Society's Hendrik W. Bode Lecture Prize",
+   "note": "Recognizes work on networked and hybrid control, formal methods for safety, and the integration of robotics, control and AI; the Bode Lecture will be delivered at the 66th IEEE Conference on Decision and Control in Portugal.",
+   "url": "https://www.engineering.upenn.edu/stories/george-pappas-to-receive-ieee-control-systems-societys-hendrik-w-bode-lecture-prize/"
+  },
+  {
+   "k": 202612,
    "date": "Dec 8, 2026",
    "kind": "press",
    "text": "Penn Engineering: When Words Become Actions: Penn Engineers Test the Safety of AI-Powered Robots",
