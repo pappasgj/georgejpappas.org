@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&amp;display=swap">
-<link rel="stylesheet" href="{{root}}assets/site.css?v={{cssv}}">
+<link rel="stylesheet" href="{{root}}assets/site.css?v={{cssv}}"><sc-if value="{{isBook}}"><link rel="stylesheet" href="lean/lean.css?v={{leanv}}"></sc-if>
 </head>
 <body data-page="{{page}}">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -92,6 +92,6 @@
 </footer>
 
 </div>
-<script src="{{root}}assets/site.js?v={{jsv}}" defer></script>
+<script src="{{root}}assets/site.js?v={{jsv}}" defer></script><sc-if value="{{isBook}}"><script src="lean/lean.js?v={{leanv}}"></script></sc-if>
 </body>
 </html>

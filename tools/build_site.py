@@ -35,7 +35,7 @@ PAGES = [
     ("publications", "Publications", "publications", "George J. Pappas — Publications",
      "All publications of George J. Pappas, newest first, with links to PDFs, DOIs and Google Scholar."),
     ("book", "Book", "book", "George J. Pappas — Book",
-     "Linear Systems Theory: From Linear Algebra to the Kalman Filter by George J. Pappas. Pella Press, January 2027. Paperback and free e-book."),
+     "Linear Systems Theory: From Linear Algebra to the Kalman Filter by George J. Pappas. Pella Press, January 2027. Paperback, free e-book, course slides, and its results in the Lean library ControlLib."),
     ("teaching", "Teaching", "teaching", "George J. Pappas — Teaching",
      "Courses taught by George J. Pappas at the University of Pennsylvania, including ESE 5000 Linear Systems Theory."),
     ("news", "Press", "press", "George J. Pappas — Press",
@@ -411,6 +411,16 @@ def nav_items(active, root):
     return items
 
 
+def lean_version():
+    """Changes whenever a file of the Lean pages (book/lean/, book/*.json) changes."""
+    import hashlib
+    h = hashlib.md5()
+    for f in ("lean/lean.js", "lean/lean.css", "data.json", "lib.json", "concepts.json", "proofs.json"):
+        with open(os.path.join(ROOT, "book", f), "rb") as g:
+            h.update(g.read())
+    return h.hexdigest()[:8]
+
+
 def asset_version(name):
     """Short content hash so browsers fetch the new stylesheet/script as soon as it changes."""
     import hashlib
@@ -435,7 +445,7 @@ def main():
         if root == "./":  # hosted paper PDFs are written as ../papers/ (for pages one folder down)
             body = body.replace('href="../papers/', 'href="papers/')
         page = render(layout, {
-            "root": root, "title": title, "description": desc, "isHome": key == "home",
+            "root": root, "title": title, "description": desc, "isHome": key == "home", "isBook": key == "book", "leanv": lean_version(),
             "canonical": SITE_URL + (folder + "/" if folder else ""), "nav": nav_items(key, root),
             "updated": updated, "year": today.year, "scholar": SCHOLAR, "page": key,
             "cssv": asset_version("site.css"), "jsv": asset_version("site.js"), "icov": asset_version("favicon-32.png"),
@@ -543,7 +553,7 @@ def write_404(layout, today, updated):
     page = render(layout, {
         "root": "/", "title": "George J. Pappas — Page not found",
         "description": "This page was not found on George J. Pappas's website. Browse his biography, research, group, publications, book, teaching and press.",
-        "isHome": False, "canonical": SITE_URL, "nav": nav_items("none", "/"),
+        "isHome": False, "isBook": False, "leanv": "", "canonical": SITE_URL, "nav": nav_items("none", "/"),
         "updated": updated, "year": today.year, "scholar": SCHOLAR, "page": "404",
         "cssv": asset_version("site.css"), "jsv": asset_version("site.js"), "icov": asset_version("favicon-32.png"),
     })

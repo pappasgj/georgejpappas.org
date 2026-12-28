@@ -1,22 +1,32 @@
-<div style="background: #011F5B; color: #FFFFFF">
-<div style="max-width: 1200px; margin: 0 auto; padding: 36px 32px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div class="lean">
+<div class="bk-hero" style="background: #011F5B; color: #FFFFFF">
+<div class="bk-in" style="max-width: 1200px; margin: 0 auto; padding: 36px 32px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
 <img src="{{root}}images/book-cover.jpg" alt="Cover of Linear Systems Theory: From Linear Algebra to the Kalman Filter" width="280" height="365" style="flex: 0 0 280px; width: 280px; height: auto; display: block; box-shadow: 0 10px 28px rgba(0,0,0,0.35)">
-<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #DCE3F0">Pella Press · Forthcoming January 1, 2027</p>
-<h1 class="page-h1" style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; line-height: 1.1; font-weight: 600">Linear Systems Theory</h1>
-<p style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 26px; color: #E8ECF4">From Linear Algebra to the Kalman Filter</p>
-<p style="margin: 0; max-width: 640px; color: #E8ECF4">State-space theory in the time domain, for graduate students and researchers in control, robotics, signal processing, and machine learning. Linear algebra is the only prerequisite.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
-<span style="border: 1px solid #FFFFFF; color: #FFFFFF; padding: 10px 18px; font-weight: 700">Free e-book (PDF)</span>
+<div class="bk-txt" style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p class="bk-k" style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #DCE3F0">Pella Press · Forthcoming January 1, 2027</p>
+<div class="bk-ttl"><p class="bk-lk">The book in Lean</p><h1 class="page-h1" style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; line-height: 1.1; font-weight: 600">Linear Systems Theory<span class="bk-inlean"> in Lean</span></h1><p class="bk-leansub">From Linear Algebra to the Kalman Filter</p></div>
+<p class="bk-sub" style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 26px; color: #E8ECF4">From Linear Algebra to the Kalman Filter</p>
+<p class="bk-desc" style="margin: 0; max-width: 640px; color: #E8ECF4">State-space theory in the time domain, for graduate students and researchers in control, robotics, signal processing, and machine learning. Linear algebra is the only prerequisite.</p>
+<div class="bk-btns" style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px"><span style="border: 1px solid #FFFFFF; color: #FFFFFF; padding: 10px 18px; font-weight: 700">Free e-book (PDF)</span>
 <span style="border: 1px solid #FFFFFF; color: #FFFFFF; padding: 10px 18px; font-weight: 700">Free Course Slides (PDF)</span>
 <span style="border: 1px solid #FFFFFF; color: #FFFFFF; padding: 10px 18px; font-weight: 700">Paperback on Amazon</span>
+<a class="bk-lean-btn" href="./#/overview" style="border: 1px solid #FFFFFF; color: #FFFFFF; padding: 10px 18px; font-weight: 700; text-decoration: none">Formalized in Lean →</a>
 </div>
-<p style="margin: 0; font-size: 15px; color: #DCE3F0">All available January 1, 2027</p>
+<p class="bk-av" style="margin: 0; font-size: 15px; color: #DCE3F0">Book, e-book and slides available January 1, 2027</p>
 </div>
 </div>
 </div>
-
-<div style="max-width: 1200px; margin: 0 auto; padding: 56px 32px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div class="lean-band"><div class="in">
+<p class="k"><a href="./#/">← Linear Systems Theory</a></p>
+<h1>The book in ControlLib</h1>
+</div></div>
+<div class="lean-sub"><div class="in">
+<nav aria-label="Book"><a href="./#/overview" data-v="overview">Overview</a><a href="./#/library" data-v="library"><span class="dk">Book results in Lean</span><span class="mb">Book results</span></a><a href="./#/graph?view=map" data-v="graph" data-gv="map">Treemap</a><a href="./#/graph?view=conc" data-v="graph" data-gv="conc"><span class="dk">Concept graph</span><span class="mb">Concepts</span></a><a href="./#/lean" data-v="lean"><span class="dk">ControlLib</span><span class="mb">ControlLib</span></a></nav>
+<span class="gsearch"><input type="search" id="gq" placeholder="Search (press /)"><div class="gres" id="gres"></div></span>
+<span class="meta" id="meta"></span>
+</div></div>
+<div class="lean-app">
+  <section class="view on" id="home"><div style="max-width: 1200px; margin: 0 auto; padding: 56px 32px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 <h2 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 28px; color: #011F5B">About the Book</h2>
 <ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px">
@@ -38,6 +48,13 @@
 </sc-for>
 </div>
 <p style="margin: 0; font-size: 15px; color: #4A5263">Afterword: Beyond Linear Systems · Notes and References · Index</p>
+<h2 style="margin: 16px 0 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 28px; color: #011F5B">Formalized in Lean</h2>
+<p style="margin: 0">The definitions and results of the book are part of <a href="https://anandgokhale.github.io/ControlLib/">ControlLib</a>, an open library for control theory in the <a href="https://lean-lang.org">Lean</a> proof assistant, built on Mathlib. The pages here show each one next to the Lean declarations that state it in <a href="https://github.com/AnandGokhale/ControlLib/tree/v1.0">version 1.0</a>.</p>
+<div class="hwrap bk-leanstats">
+<div class="stats" id="hstats"></div>
+</div>
+<noscript><div class="lean-note"><p><b>The book in ControlLib.</b> All 667 results of the book have been formalized and verified in Lean. Its definitions, theorems, propositions, lemmas and corollaries are in <a href="https://github.com/AnandGokhale/ControlLib/tree/v1.0">ControlLib 1.0</a> and Mathlib, and the Lean code for the worked examples is on this site. The interactive views on this page need JavaScript.</p></div></noscript>
+<nav class="bk-tabs" aria-label="The book in Lean"><a href="./#/overview">Overview</a><a href="./#/library">Book results in Lean</a><a href="./#/graph?view=map">Treemap</a><a href="./#/graph?view=conc">Concept graph</a><a href="./#/lean">ControlLib</a></nav>
 <h2 style="margin: 16px 0 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 28px; color: #011F5B">For Instructors</h2>
 <p style="margin: 0">Course slides for every chapter will be posted here as free PDFs on January 1, 2027. Instructors at accredited institutions also receive the instructor’s edition of the book, with solutions to all exercises, and the LaTeX source of the slides. Email <a href="mailto:pellapressbooks@gmail.com">pellapressbooks@gmail.com</a> and say which course you plan to use the book for.</p>
 <h2 style="margin: 16px 0 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 28px; color: #011F5B">How to Cite</h2>
@@ -46,6 +63,7 @@
 <h3 style="margin: 0; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #011F5B">BibTeX</h3>
 <button type="button" id="copy-bibtex" class="js-only" hidden style="font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; background: #FFFFFF; color: #011F5B; border: 1px solid #011F5B; padding: 8px 14px; min-height: 44px">Copy BibTeX</button>
 </div>
+
 <sc-if value="{{released}}"><pre id="bibtex" style="margin: 0; background: #011F5B; color: #E8ECF4; padding: 18px 20px; font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-size: 14px; line-height: 1.6; overflow-x: auto; white-space: pre">{{bibtex}}</pre></sc-if>
 <sc-if value="{{prerelease}}"><pre id="bibtex" style="margin: 0; background: #011F5B; color: #E8ECF4; padding: 18px 20px; font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-size: 14px; line-height: 1.6; overflow-x: auto; white-space: pre">{{bibtex_prerelease}}</pre></sc-if>
 </div>
@@ -57,9 +75,11 @@
 <span><strong>ISBN</strong> · 979-8-9984760-0-6</span>
 <span><strong>Format</strong> · 703 pages, 7.44 × 9.69 in</span>
 <span><strong>Paperback</strong> · $39.99 on Amazon</span>
+
 <sc-if value="{{released}}"><span><strong>Free e-book (PDF)</strong> · <a href="https://doi.org/10.5281/zenodo.23087184">doi.org/10.5281/zenodo.23087184</a></span></sc-if>
 <sc-if value="{{prerelease}}"><span><strong>Free e-book (PDF)</strong> · posted on this page January 1, 2027</span></sc-if>
 <span><strong>Free course slides (PDF)</strong> · posted on this page January 1, 2027</span>
+<span><strong>In Lean</strong> · <a href="https://github.com/AnandGokhale/ControlLib/tree/v1.0">GitHub</a> · <a href="./#/overview">browse it here</a></span>
 </div>
 <div style="border: 1px solid #DDE1E8; padding: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 15px">
 <h2 style="margin: 0 0 4px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #011F5B">Course</h2>
@@ -68,3 +88,42 @@
 </div>
 </div>
 </div>
+</section>
+
+  <section class="view" id="overview"><div class="ov" id="ovbody"></div></section>
+  <section class="view" id="graph">
+    <div class="gbar">
+      <h2>Graph</h2>
+      <span class="seg" id="gview"><button data-v="map" class="on">Treemap</button><button data-v="conc">Concepts</button></span>
+      <input type="search" id="gfind" placeholder="Find a label or title">
+      <span class="glab">Dependency edges</span>
+      <span class="seg" id="gedge"><button data-v="lean">Lean</button><button data-v="nl">Natural language</button><button data-v="both" class="on">Both</button></span>
+      <span class="glab">Node types</span>
+      <span class="seg" id="gnode"><button data-v="thm" class="on">Theorem</button><button data-v="pro" class="on">Proposition</button><button data-v="other" class="on">Other</button></span>
+    </div>
+    <div class="gkey2" id="gkeycity"><span class="legend" id="gleg"></span><span class="gnote" style="margin-left:auto">Square = result, circle = definition · hover for dependencies, click to focus · edges: <span style="color:var(--lean)">■ Lean proof</span> <span style="color:var(--nl)">■ book text</span></span></div>
+    <div class="gkey2" id="gkeyalt" style="display:none"><span class="legend"><span><i class="sw" style="background:#7F77DD"></i>Foundations</span><span><i class="sw" style="background:#1D9E75"></i>Model</span><span><i class="sw" style="background:#D85A30"></i>Structure</span><span><i class="sw" style="background:#D4537E"></i>Stability</span><span id="legB" style="display:none"><i class="sw" style="background:#C08A1E"></i>Feedback</span><span id="legO" style="display:none"><i class="sw" style="background:#2A7FBF"></i>Optimal control</span><span id="legE" style="display:none"><i class="sw" style="background:#5B8C3A"></i>Estimation</span></span><span class="gnote" id="altnote" style="margin-left:auto"></span></div>
+    <div class="gbody" id="altbody" style="display:none"><div class="city" style="background:#fff"><svg id="asvg"></svg><div class="tip" id="atip"></div></div><div class="focus" id="afocus"></div></div>
+    <div class="gkey2" id="gkeymap" style="display:none"><span class="legend"></span><span class="gnote" style="margin-left:auto">One mark per definition, result and example, in book order · hover to see what it uses and what uses it · click to open it · click a color to highlight it · lines: ━ Lean, ┄ book, thick = both</span></div>
+    <div class="gbody" id="mapbody" style="display:none"><div class="bmap" id="bmapw"><svg id="msvg"></svg><div class="tip" id="mtip"></div></div></div>
+    <div class="gbody" id="citybody">
+      <div class="city" id="city"><svg id="csvg"></svg><div class="tip" id="ctip"></div>
+        <div class="zoom"><button id="zin" title="Zoom in">+</button><button id="zfit" title="Fit">⤢</button><button id="zout" title="Zoom out">−</button></div>
+      </div>
+      <div class="focus" id="focus"></div>
+    </div>
+  </section>
+
+  <section class="view" id="library">
+    <aside class="side" id="side"><div class="sbar"><input type="search" id="lfind" placeholder="Filter results"><button class="seg" style="border:1px solid var(--line);background:#fff;border-radius:6px;font-size:12.5px;cursor:pointer;padding:4px 8px" id="hidelist">Hide list</button><div id="treeleg"></div></div><div id="tree"></div></aside>
+    <div class="detail" id="detail"><div class="empty">Select a label to view its statement, its Lean declarations and its dependencies.</div></div>
+  </section>
+  <section class="view" id="lean">
+    <aside class="side" id="lside"><div class="sbar"><input type="search" id="lnfind" placeholder="Search Lean names"></div><div id="ltree"></div></aside>
+    <div class="detail" id="ldetail"></div>
+  </section>
+  </div>
+<div class="lean-note" id="foot"></div>
+</div>
+
+
