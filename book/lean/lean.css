@@ -568,9 +568,6 @@
 .lean .bx-book{padding-right:20px!important}.lean .bx-lean{padding-left:20px!important}
 }
 .lean .isteps{margin:0;padding-left:22px;max-width:820px}.lean .isteps li{margin:0 0 14px;padding-left:4px;line-height:1.65}
-.bk-tabs{display:flex;flex-wrap:wrap;gap:0 28px;background:#F7F8FB;border-bottom:1px solid #DDE1E8;padding:0 20px;font-size:16px;font-weight:600}
-.bk-tabs a,.lean .bk-tabs a{color:#1B1F2A!important;padding:14px 0 11px;border-bottom:3px solid transparent;text-decoration:none!important}
-.bk-tabs a:hover,.bk-tabs a:focus-visible,.lean .bk-tabs a:hover{color:#011F5B!important;border-bottom-color:#990000}
 .lean .ovp{font-size:17px;line-height:1.65;max-width:820px;margin:8px 0 12px}
 .lean .ovp code{font-size:.9em;background:#F3F5F9;padding:1px 4px}
 .lean .ovgx{margin:14px 0}
@@ -607,3 +604,11 @@
 .lean.loading .lean-app::before,.lean.failed .lean-app::before{display:block;padding:40px 32px;max-width:1200px;margin:0 auto;box-sizing:border-box;width:100%;font-size:17px;color:#4A5263}
 .lean.loading .lean-app::before{content:"Loading…"}
 .lean.failed .lean-app::before{content:"The Lean code could not be loaded. Please reload the page."}
+.bk-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bk-cards a{display:flex;flex-direction:column;gap:4px;padding:16px 20px;border:1px solid #C9D0DC;border-top:3px solid #011F5B;background:#fff;color:#4A5263!important;font-size:15px;line-height:1.45;text-decoration:none!important}
+.bk-cards b{color:#011F5B;font-size:18px;font-weight:700}
+.bk-cards a.m{grid-column:1/-1;background:#011F5B;border-color:#011F5B;color:#DDE4F0!important}
+.bk-cards a.m b{color:#fff}
+.bk-cards a:hover,.bk-cards a:focus-visible{border-color:#990000;background:#F7F8FB}
+.bk-cards a.m:hover,.bk-cards a.m:focus-visible{background:#0A2F7A;border-color:#990000}
+@media(max-width:600px){.bk-cards{grid-template-columns:1fr}}
