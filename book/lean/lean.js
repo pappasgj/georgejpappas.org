@@ -274,12 +274,7 @@ function guideHTML(){
   <div class="legend">${kindLeg()}</div>
   <p>The treemap uses the same colors.</p>
   <h2>Where the results live</h2>
-  <p>The Lean code comes from three libraries, and each page says which:</p>
-  <ul>
-   <li><b><a href="https://leanprover-community.github.io/" target="_blank" rel="noopener">Mathlib</a></b> has the standard mathematics, mostly linear algebra.</li>
-   <li><b><a href="https://github.com/AnandGokhale/ControlLib/tree/v1.0" target="_blank" rel="noopener">ControlLib 1.0</a></b> has the control theory, and the mathematics it needs beyond Mathlib. Some results draw on both.</li>
-   <li><b><a href="https://github.com/pappasgj/LinearSystems/tree/v1.0.0" target="_blank" rel="noopener">LinearSystems 1.0.0</a></b>, the author’s library in which the book was first formalized, has the worked examples.</li>
-  </ul>
+  <p>The definitions and results of the book are in two libraries, and each page says which:</p><ul><li><b><a href="https://github.com/AnandGokhale/ControlLib/tree/v1.0" target="_blank" rel="noopener">ControlLib 1.0</a></b> has the control theory, and the mathematics it needs beyond Mathlib. This is the library to use for your own work.</li><li><b><a href="https://leanprover-community.github.io/" target="_blank" rel="noopener">Mathlib</a></b>, on which ControlLib is built, has the standard mathematics, mostly linear algebra. Some results draw on both.</li></ul><p>The worked examples are not in ControlLib. Their code is in <a href="https://github.com/pappasgj/LinearSystems/tree/v1.0.0" target="_blank" rel="noopener">LinearSystems 1.0.0</a>, the archive of the book’s original formalization.</p>
   <p>ControlLib and Mathlib serve more than this book, so a single result of the book is often split across several declarations, and many are more general. The links to ControlLib go to version 1.0, where the locations are fixed; they may move in later versions.</p>`:''}
   </div>`}
 function showDetail(L){
@@ -303,7 +298,7 @@ function showDetail(L){
   const sib=BYCH[it.ch]||[],k=sib.indexOf(L),prev=sib[k-1],next=sib[k+1];
   const usedAll=[...new Set([...(it.usedby_lean||[]),...(it.citedby||[])])].filter(x=>IT[x]);
   const right=it.status==='example'?`<p class="bx-cap">Lean <span>· LinearSystems 1.0.0</span></p>
-    <p class="bx-small" style="margin-top:0">This worked example is not part of ControlLib. The code uses the names of the author’s <a href="https://github.com/pappasgj/LinearSystems/tree/v1.0.0" target="_blank" rel="noopener">LinearSystems</a> library, which can differ from ControlLib’s.</p>
+    <p class="bx-small" style="margin-top:0">This worked example is not part of ControlLib. The code is from <a href="https://github.com/pappasgj/LinearSystems/tree/v1.0.0" target="_blank" rel="noopener">LinearSystems</a>, the archive of the book’s original formalization, and its names can differ from ControlLib’s.</p>
     ${it.decls.map((d,i)=>`<div class="bx-decl">${d.part?`<div class="bx-part">${esc(d.part).replace(/`([^`]+)`/g,'<code>$1</code>')}</div>`:''}<pre class="bx-code">${leanHTML(d.stmt)}</pre>
     <div class="bx-meta"><span class="bx-lib l">LinearSystems</span> theorem · <a href="https://github.com/pappasgj/LinearSystems/blob/v1.0.0/LinearSystemsBook/${d.src}" target="_blank" rel="noopener">source (v1.0.0)</a> · <a href="#" class="bx-px" data-i="${i}">show proof (${d.plines} line${d.plines==1?'':'s'})</a></div><pre class="bx-code bx-proof" id="bxp${i}" hidden></pre></div>`).join('')}
     ${(it.lean||[]).length?`<p class="bx-small">Uses ${list(it.lean)}.</p>`:''}`
@@ -438,7 +433,7 @@ function showOverview(){
    <p class="ovp">Every proof has been checked by machine, step by step, down to the axioms. Lean accepts a step only if it follows from the definitions, the hypotheses and results already proved, so a complete proof has no gaps and no unstated assumptions. Its correctness rests on Lean’s proof checker, a small program, and not on the care of a referee.</p>
    <h2>The book in Lean</h2>
    ${row([[f(res.length-ndef(1)),'theorems, propositions, lemmas and corollaries'],[f(LABS.length-res.length),'worked examples'],[f(ndef(1)),'definitions']])}
-   <p class="ovp">The ${ndef(0)} results are the theorems, propositions, lemmas and corollaries together with the worked examples. A single result of the book often corresponds to several Lean statements: apart from the examples, the book’s definitions and results correspond to ${f(S.used.decls+S.used.mathlib)} declarations in ControlLib and Mathlib. The code for the examples comes from the author’s <a href="https://github.com/pappasgj/LinearSystems" target="_blank" rel="noopener">LinearSystems</a> library, where the book was first formalized.</p>
+   <p class="ovp">The ${ndef(0)} results are the theorems, propositions, lemmas and corollaries together with the worked examples. A single result of the book often corresponds to several Lean statements: apart from the examples, the book’s definitions and results correspond to ${f(S.used.decls+S.used.mathlib)} declarations in ControlLib and Mathlib. The code for the examples is in <a href="https://github.com/pappasgj/LinearSystems" target="_blank" rel="noopener">LinearSystems</a>, the archive of the book’s original formalization.</p>
    <h2>Explore</h2>
    <div class="ovcards">
     <a href="#/library" class="ovcard"><b>Book results in Lean</b><span>The text of the book and its Lean code, side by side. A good place to start is the Kalman rank condition, Theorem 13.6.</span><em>Open the results →</em></a>
