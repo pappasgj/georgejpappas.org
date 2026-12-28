@@ -612,3 +612,6 @@
 .bk-cards a:hover,.bk-cards a:focus-visible{border-color:#990000;background:#F7F8FB}
 .bk-cards a.m:hover,.bk-cards a.m:focus-visible{background:#0A2F7A;border-color:#990000}
 @media(max-width:600px){.bk-cards{grid-template-columns:1fr}}
+.lean[data-view="lean"] .lean-app{height:auto!important;min-height:0!important}
+.lean #lean.view.on,.lean #lean #ldetail{height:auto!important;overflow:visible!important}
+.lean #lean #ldetail [id]{scroll-margin-top:72px}
