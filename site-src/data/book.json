@@ -7,19 +7,27 @@
    "chapters": [
     {
      "n": "1",
-     "t": "Introduction to Vector Spaces"
+     "t": "Introduction to Vector Spaces",
+     "pdf": "Pappas-LinearSystems-Lecture01.pdf",
+     "slides": 27
     },
     {
      "n": "2",
-     "t": "Introduction to Linear Maps"
+     "t": "Introduction to Linear Maps",
+     "pdf": "Pappas-LinearSystems-Lecture02.pdf",
+     "slides": 27
     },
     {
      "n": "3",
-     "t": "Least Squares Theory"
+     "t": "Least Squares Theory",
+     "pdf": "Pappas-LinearSystems-Lecture03.pdf",
+     "slides": 25
     },
     {
      "n": "4",
-     "t": "Matrix Decompositions"
+     "t": "Matrix Decompositions",
+     "pdf": "Pappas-LinearSystems-Lecture04.pdf",
+     "slides": 26
     }
    ]
   },
@@ -29,19 +37,27 @@
    "chapters": [
     {
      "n": "5",
-     "t": "Linear System Models"
+     "t": "Linear System Models",
+     "pdf": "Pappas-LinearSystems-Lecture05.pdf",
+     "slides": 24
     },
     {
      "n": "6",
-     "t": "Linear Systems and Functions of a Matrix"
+     "t": "Linear Systems and Functions of a Matrix",
+     "pdf": "Pappas-LinearSystems-Lecture06.pdf",
+     "slides": 27
     },
     {
      "n": "7",
-     "t": "The Response of Continuous-Time Linear Systems"
+     "t": "The Response of Continuous-Time Linear Systems",
+     "pdf": "Pappas-LinearSystems-Lecture07.pdf",
+     "slides": 23
     },
     {
      "n": "8",
-     "t": "The Response of Time-Varying Linear Systems"
+     "t": "The Response of Time-Varying Linear Systems",
+     "pdf": "Pappas-LinearSystems-Lecture08.pdf",
+     "slides": 24
     }
    ]
   },
@@ -51,19 +67,27 @@
    "chapters": [
     {
      "n": "9",
-     "t": "Lyapunov Stability"
+     "t": "Lyapunov Stability",
+     "pdf": "Pappas-LinearSystems-Lecture09.pdf",
+     "slides": 25
     },
     {
      "n": "10",
-     "t": "Stability of Linear Time-Invariant Systems"
+     "t": "Stability of Linear Time-Invariant Systems",
+     "pdf": "Pappas-LinearSystems-Lecture10.pdf",
+     "slides": 23
     },
     {
      "n": "11",
-     "t": "Stability of Time-Varying Linear Systems"
+     "t": "Stability of Time-Varying Linear Systems",
+     "pdf": "Pappas-LinearSystems-Lecture11.pdf",
+     "slides": 22
     },
     {
      "n": "12",
-     "t": "Input–Output Stability"
+     "t": "Input–Output Stability",
+     "pdf": "Pappas-LinearSystems-Lecture12.pdf",
+     "slides": 22
     }
    ]
   },
@@ -73,19 +97,27 @@
    "chapters": [
     {
      "n": "13",
-     "t": "Controllability"
+     "t": "Controllability",
+     "pdf": "Pappas-LinearSystems-Lecture13.pdf",
+     "slides": 26
     },
     {
      "n": "14",
-     "t": "Observability"
+     "t": "Observability",
+     "pdf": "Pappas-LinearSystems-Lecture14.pdf",
+     "slides": 27
     },
     {
      "n": "15",
-     "t": "The Kalman Decomposition"
+     "t": "The Kalman Decomposition",
+     "pdf": "Pappas-LinearSystems-Lecture15.pdf",
+     "slides": 25
     },
     {
      "n": "16",
-     "t": "Realization and Model Reduction"
+     "t": "Realization and Model Reduction",
+     "pdf": "Pappas-LinearSystems-Lecture16.pdf",
+     "slides": 27
     }
    ]
   },
@@ -95,15 +127,21 @@
    "chapters": [
     {
      "n": "17",
-     "t": "Eigenvalue Placement by State Feedback"
+     "t": "Eigenvalue Placement by State Feedback",
+     "pdf": "Pappas-LinearSystems-Lecture17.pdf",
+     "slides": 26
     },
     {
      "n": "18",
-     "t": "State Observers and Output Feedback"
+     "t": "State Observers and Output Feedback",
+     "pdf": "Pappas-LinearSystems-Lecture18.pdf",
+     "slides": 26
     },
     {
      "n": "19",
-     "t": "Output Regulation"
+     "t": "Output Regulation",
+     "pdf": "Pappas-LinearSystems-Lecture19.pdf",
+     "slides": 27
     }
    ]
   },
@@ -113,15 +151,21 @@
    "chapters": [
     {
      "n": "20",
-     "t": "The Finite-Horizon Linear Quadratic Regulator"
+     "t": "The Finite-Horizon Linear Quadratic Regulator",
+     "pdf": "Pappas-LinearSystems-Lecture20.pdf",
+     "slides": 24
     },
     {
      "n": "21",
-     "t": "Infinite-Horizon LQR and the Algebraic Riccati Equation"
+     "t": "Infinite-Horizon LQR and the Algebraic Riccati Equation",
+     "pdf": "Pappas-LinearSystems-Lecture21.pdf",
+     "slides": 25
     },
     {
      "n": "22",
-     "t": "Continuous-Time LQR"
+     "t": "Continuous-Time LQR",
+     "pdf": "Pappas-LinearSystems-Lecture22.pdf",
+     "slides": 24
     }
    ]
   },
@@ -131,24 +175,37 @@
    "chapters": [
     {
      "n": "23",
-     "t": "Linear Quadratic Stochastic Control"
+     "t": "Linear Quadratic Stochastic Control",
+     "pdf": "Pappas-LinearSystems-Lecture23.pdf",
+     "slides": 26
     },
     {
      "n": "24",
-     "t": "Optimal Linear Estimation"
+     "t": "Optimal Linear Estimation",
+     "pdf": "Pappas-LinearSystems-Lecture24.pdf",
+     "slides": 25
     },
     {
      "n": "25",
-     "t": "The Kalman Filter"
+     "t": "The Kalman Filter",
+     "pdf": "Pappas-LinearSystems-Lecture25.pdf",
+     "slides": 26
     },
     {
      "n": "26",
-     "t": "Linear Quadratic Gaussian Control"
+     "t": "Linear Quadratic Gaussian Control",
+     "pdf": "Pappas-LinearSystems-Lecture26.pdf",
+     "slides": 24
     }
    ]
   }
  ],
  "bibtex_prerelease": "@book{pappas2027linear,\n  author    = {George J. Pappas},\n  title     = {Linear Systems Theory: From Linear Algebra to the Kalman Filter},\n  publisher = {Pella Press},\n  year      = {2027},\n  isbn      = {979-8-9984760-0-6}\n}",
- "released": false,
- "prerelease": true
+ "released": true,
+ "prerelease": false,
+ "slides_all": {
+  "pdf": "Pappas-LinearSystems-Slides-All.pdf",
+  "slides": 653,
+  "size": "8.8 MB"
+ }
 }
