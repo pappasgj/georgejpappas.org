@@ -36,7 +36,7 @@ for p in pages:
     for img in re.findall(r'<img [^>]*>',s):
         if 'alt=' not in img: issues.append((rel,'no alt',img[:80]))
 book = lambda i: i[1] == 'not in print' and ('Linear Systems Theory' in i[2] or 'Pella Press' in i[2] or 'January 1, 2027' in i[2])
-price = lambda i: i[1] == 'dollars' and 'on Amazon' in i[2]  # the book's list price is fine
+price = lambda i: i[1] == 'dollars' and ('on Amazon' in i[2] or 'amazon.com/dp/' in i[2])  # the book's list price is fine
 issues = [i for i in issues if not book(i) and not price(i)]
 for i in issues: print(i)
 print(len(pages), 'pages', len(issues), 'issues')
