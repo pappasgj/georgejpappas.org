@@ -42,6 +42,12 @@ PAGES = [
      "Press coverage of George J. Pappas and his research group at the University of Pennsylvania: AI safety, robot jailbreaking, and Penn's undergraduate degree in AI."),
 ]
 
+# Pages below a menu page, not in the menu: (key, menu page they belong to, folder, title, description).
+SUB_PAGES = [
+    ("instructors", "book", "book/instructors", "Linear Systems Theory — For Instructors",
+     "Instructor resources for Linear Systems Theory by George J. Pappas: the instructor's edition with solutions and the LaTeX sources of the course slides, for faculty teaching a course."),
+]
+
 # ---------------------------------------------------------------- template engine
 
 _TAG = re.compile(r"<(/?)(sc-for|sc-if)\b([^>]*)>")
@@ -370,6 +376,11 @@ def ctx_book():
     return load("book.json")
 
 
+def ctx_instructors():
+    path = os.path.join(ROOT, "book", "instructors", "files.json")
+    return json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {"files": [], "iterations": 0}
+
+
 def ctx_teaching():
     return load("teaching.json")
 
@@ -433,8 +444,9 @@ def main():
         layout = f.read()
     today = datetime.date.today()
     updated = today.strftime("%B ") + str(today.day) + today.strftime(", %Y")
-    for key, label, folder, title, desc in PAGES:
-        root = "../" if folder else "./"
+    for key, label, folder, title, desc in PAGES + SUB_PAGES:
+        root = "../" * (folder.count("/") + 1) if folder else "./"
+        active = label if key not in [q[0] for q in PAGES] else key
         with open(os.path.join(SRC, "pages", key + ".html"), encoding="utf-8") as f:
             body_src = f.read()
         with open(os.path.join(SRC, "pub-item.html"), encoding="utf-8") as f:
@@ -446,7 +458,7 @@ def main():
             body = body.replace('href="../papers/', 'href="papers/')
         page = render(layout, {
             "root": root, "title": title, "description": desc, "isHome": key == "home", "isBook": key == "book", "leanv": lean_version(),
-            "canonical": SITE_URL + (folder + "/" if folder else ""), "nav": nav_items(key, root),
+            "canonical": SITE_URL + (folder + "/" if folder else ""), "nav": nav_items(active, root),
             "updated": updated, "year": today.year, "scholar": SCHOLAR, "page": key,
             "cssv": asset_version("site.css"), "jsv": asset_version("site.js"), "icov": asset_version("favicon-32.png"),
         })
@@ -565,7 +577,7 @@ def write_404(layout, today, updated):
 
 def write_sitemap(today):
     urls = "".join("  <url><loc>%s</loc><lastmod>%s</lastmod></url>\n" % (SITE_URL + (p[2] + "/" if p[2] else ""), today.isoformat())
-                   for p in PAGES)
+                   for p in PAGES + SUB_PAGES)
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")
     with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as f:

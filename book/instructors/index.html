@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linear Systems Theory — For Instructors</title>
+<meta name="description" content="Instructor resources for Linear Systems Theory by George J. Pappas: the instructor&#x27;s edition with solutions and the LaTeX sources of the course slides, for faculty teaching a course.">
+<link rel="canonical" href="https://georgejpappas.org/book/instructors/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Linear Systems Theory — For Instructors">
+<meta property="og:description" content="Instructor resources for Linear Systems Theory by George J. Pappas: the instructor&#x27;s edition with solutions and the LaTeX sources of the course slides, for faculty teaching a course.">
+<meta property="og:url" content="https://georgejpappas.org/book/instructors/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../assets/favicon.ico?v=e6fd2bf3" sizes="any">
+<link rel="icon" href="../../assets/favicon-32.png?v=e6fd2bf3" type="image/png" sizes="32x32">
+<link rel="icon" href="../../assets/favicon-192.png?v=e6fd2bf3" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png?v=e6fd2bf3">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/site.css?v=a32a6641">
+</head>
+<body data-page="instructors">
+<a class="skip-link" href="#main">Skip to content</a>
+<div style="font-family: 'Source Sans 3', system-ui, sans-serif; color: #1B1F2A; background: #FFFFFF; font-size: 17px; line-height: 1.55">
+
+<div style="background: #011F5B; height: 6px; border-bottom: 3px solid #990000"></div>
+<header style="background: #FFFFFF; border-bottom: 1px solid #DDE1E8">
+<div style="max-width: 1200px; margin: 0 auto; padding: 14px 32px; display: flex; justify-content: space-between; align-items: center; gap: 20px">
+<div style="display: flex; align-items: center; gap: 14px; min-width: 0"><a href="https://www.upenn.edu/" title="University of Pennsylvania" style="display: block; flex-shrink: 0"><img class="brand-logo" src="../../images/penn-logo.jpg" alt="University of Pennsylvania" width="122" height="40" style="height: 40px; width: auto; display: block"></a><span class="brand-div" style="width: 1px; height: 34px; background: #C5CBD6"></span><a href="../../" class="brand-name" style="color: #990000; font-family: 'Source Serif 4', Georgia, serif; font-size: 26px; font-weight: 700; white-space: nowrap; text-decoration: none">George J. Pappas</a></div>
+<nav class="nav-full" aria-label="Main" style="display: flex; align-items: center; gap: 20px; font-size: 16px; font-weight: 600; white-space: nowrap">
+<a href="../../" aria-current="false" style="color: #1B1F2A; padding: 6px 0">Home</a>
+<a href="../../bio/" aria-current="false" style="color: #1B1F2A; padding: 6px 0">Bio</a>
+<a href="../../research/" aria-current="false" style="color: #1B1F2A; padding: 6px 0">Research</a>
+<a href="../../group/" aria-current="false" style="color: #1B1F2A; padding: 6px 0">Group</a>
+<a href="../../publications/" aria-current="false" style="color: #1B1F2A; padding: 6px 0">Publications</a>
+<a href="../../book/" aria-current="page" style="color: #011F5B; border-bottom: 3px solid #990000; padding: 6px 0">Book</a>
+<a href="../../teaching/" aria-current="false" style="color: #1B1F2A; padding: 6px 0">Teaching</a>
+<a href="../../press/" aria-current="false" style="color: #1B1F2A; padding: 6px 0">Press</a>
+<span style="width: 1px; height: 20px; background: #C5CBD6" aria-hidden="true"></span>
+<span style="display: flex; align-items: center; gap: 12px">
+<a href="https://scholar.google.com/citations?user=Kia-4B0AAAAJ" class="social" title="Google Scholar"><img src="../../images/icons/scholar.png" alt="Google Scholar" width="22" height="22" style="display: block; width: 22px; height: 22px"></a>
+<a href="https://www.linkedin.com/in/george-pappas-283a2710a/" class="social" title="LinkedIn"><img src="../../images/icons/linkedin.png" alt="LinkedIn" width="22" height="22" style="display: block; width: 22px; height: 22px"></a>
+<a href="https://twitter.com/pappasg69" class="social" title="X"><img src="../../images/icons/x.png" alt="X" width="20" height="20" style="display: block; width: 20px; height: 20px"></a>
+</span>
+</nav>
+<details class="nav-mobile" style="position: relative">
+<summary style="list-style: none; cursor: pointer; border: 1px solid #011F5B; color: #011F5B; font-weight: 700; padding: 10px 16px">Menu</summary>
+<nav aria-label="Main menu" style="position: absolute; right: 0; top: 52px; z-index: 10; background: #FFFFFF; border: 1px solid #DDE1E8; border-top: 3px solid #990000; padding: 8px 0; min-width: 220px; display: flex; flex-direction: column; font-weight: 600">
+<a href="../../" aria-current="false" style="padding: 10px 18px; color: #1B1F2A">Home</a>
+<a href="../../bio/" aria-current="false" style="padding: 10px 18px; color: #1B1F2A">Bio</a>
+<a href="../../research/" aria-current="false" style="padding: 10px 18px; color: #1B1F2A">Research</a>
+<a href="../../group/" aria-current="false" style="padding: 10px 18px; color: #1B1F2A">Group</a>
+<a href="../../publications/" aria-current="false" style="padding: 10px 18px; color: #1B1F2A">Publications</a>
+<a href="../../book/" aria-current="page" style="padding: 10px 18px; color: #011F5B">Book</a>
+<a href="../../teaching/" aria-current="false" style="padding: 10px 18px; color: #1B1F2A">Teaching</a>
+<a href="../../press/" aria-current="false" style="padding: 10px 18px; color: #1B1F2A">Press</a>
+<span style="height: 1px; background: #DDE1E8; margin: 6px 18px" aria-hidden="true"></span>
+<a href="https://scholar.google.com/citations?user=Kia-4B0AAAAJ" style="padding: 8px 18px; color: #4A5263; font-weight: 400; display: flex; align-items: center; gap: 10px"><img src="../../images/icons/scholar.png" alt="" width="20" height="20" style="width: 20px; height: 20px">Google Scholar</a>
+<a href="https://www.linkedin.com/in/george-pappas-283a2710a/" style="padding: 8px 18px; color: #4A5263; font-weight: 400; display: flex; align-items: center; gap: 10px"><img src="../../images/icons/linkedin.png" alt="" width="20" height="20" style="width: 20px; height: 20px">LinkedIn</a>
+<a href="https://twitter.com/pappasg69" style="padding: 8px 18px; color: #4A5263; font-weight: 400; display: flex; align-items: center; gap: 10px"><img src="../../images/icons/x.png" alt="" width="20" height="20" style="width: 20px; height: 20px">X</a>
+</nav>
+</details>
+</div>
+</header>
+
+<main id="main">
+<div style="background: #011F5B; color: #FFFFFF">
+<div style="max-width: 900px; margin: 0 auto; padding: 36px 32px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #DCE3F0"><a href="../" style="color: #DCE3F0">← Linear Systems Theory</a></p>
+<h1 class="page-h1" style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; line-height: 1.1; font-weight: 600">For Instructors</h1>
+<p style="margin: 0; max-width: 640px; color: #E8ECF4">The instructor’s edition of the book, with solutions to all exercises, and the LaTeX sources of the course slides, for faculty teaching a course from the book.</p>
+</div>
+</div>
+<div style="max-width: 900px; margin: 0 auto; padding: 40px 32px 56px; display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 28px; color: #011F5B">1. Request access</h2>
+<p style="margin: 0">Email <a href="mailto:pellapressbooks@gmail.com?subject=Instructor%20access%3A%20Linear%20Systems%20Theory&amp;body=Name%3A%0ATitle%3A%0AInstitution%20and%20department%3A%0AInstitutional%20email%3A%0ACourse%20number%20and%20title%3A%0ATerm%3A%0ALevel%20(graduate%20or%20undergraduate)%3A%0AExpected%20enrollment%3A%0ACourse%20web%20page%3A%0A">pellapressbooks@gmail.com</a> from your institutional address with:</p>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 4px">
+<li>your name, title, institution and department</li>
+<li>the course number and title, the term, and the level (graduate or undergraduate)</li>
+<li>the expected enrollment and a link to the course web page, if there is one</li>
+</ul>
+<p style="margin: 0">You will receive the password by email, usually within a few days. The free PDF of the book and the PDF slides do not need a password: they are on the <a href="../">book page</a>.</p>
+<h2 style="margin: 16px 0 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 28px; color: #011F5B">2. Download</h2>
+<noscript><p style="margin: 0"><b>The download needs JavaScript.</b> The files are encrypted and are unlocked in your browser with the password.</p></noscript>
+<form id="unlock" class="js-only" hidden style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center" autocomplete="off">
+<label for="pw" style="font-weight: 700">Password</label>
+<input id="pw" type="password" required style="font: inherit; padding: 10px 12px; border: 1px solid #8A93A6; min-width: 260px; min-height: 44px">
+<button type="submit" style="font: inherit; font-weight: 700; cursor: pointer; background: #011F5B; color: #FFFFFF; border: 0; padding: 10px 18px; min-height: 44px">Unlock</button>
+</form>
+<p id="status" role="status" style="margin: 0; color: #4A5263"></p>
+<div id="files" style="display: flex; flex-direction: column; gap: 10px">
+
+<div style="border: 1px solid #DDE1E8; padding: 16px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+<span><strong>Instructor’s edition (PDF, with solutions)</strong><br><span style="font-size: 14px; color: #4A5263">Pappas-LinearSystemsTheory-2027-Instructor.pdf · 5.1 MB</span></span>
+<button type="button" class="dl" data-enc="Pappas-LinearSystemsTheory-2027-Instructor.pdf.enc" data-name="Pappas-LinearSystemsTheory-2027-Instructor.pdf" data-type="application/pdf" disabled style="font: inherit; font-weight: 700; cursor: pointer; background: #FFFFFF; color: #011F5B; border: 1px solid #011F5B; padding: 8px 16px; min-height: 44px">Download</button>
+</div>
+
+<div style="border: 1px solid #DDE1E8; padding: 16px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+<span><strong>Slide sources (LaTeX, all 26 lectures)</strong><br><span style="font-size: 14px; color: #4A5263">Pappas-LinearSystems-Slides-LaTeX.zip · 538 KB</span></span>
+<button type="button" class="dl" data-enc="Pappas-LinearSystems-Slides-LaTeX.zip.enc" data-name="Pappas-LinearSystems-Slides-LaTeX.zip" data-type="application/zip" disabled style="font: inherit; font-weight: 700; cursor: pointer; background: #FFFFFF; color: #011F5B; border: 1px solid #011F5B; padding: 8px 16px; min-height: 44px">Download</button>
+</div>
+
+</div>
+<h2 style="margin: 16px 0 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 28px; color: #011F5B">Terms of use</h2>
+<p style="margin: 0">These materials are for your own teaching. You are welcome to adapt the slides for your course; please keep the reference to the book. Do not post the instructor’s edition, the solutions or the slide sources publicly, and do not give the solutions to students. Errata and questions are welcome at <a href="mailto:pellapressbooks@gmail.com">pellapressbooks@gmail.com</a>.</p>
+</div>
+<script>
+(function () {
+  var ITER = 600000, form = document.getElementById('unlock'), status = document.getElementById('status');
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('button.dl'));
+  if (!window.crypto || !crypto.subtle || !window.fetch) { status.textContent = 'This browser cannot unlock the files. Please try a current version of Chrome, Firefox, Safari or Edge.'; return; }
+  form.hidden = false;
+  var password = null;
+  function key(pw, salt) {
+    return crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveKey']).then(function (k) {
+      return crypto.subtle.deriveKey({ name: 'PBKDF2', salt: salt, iterations: ITER, hash: 'SHA-256' }, k, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+    });
+  }
+  function open(enc, pw) {
+    return fetch(enc, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error('fetch'); return r.arrayBuffer(); }).then(function (buf) {
+      var b = new Uint8Array(buf), salt = b.slice(4, 20), iv = b.slice(20, 32);
+      return key(pw, salt).then(function (k) { return crypto.subtle.decrypt({ name: 'AES-GCM', iv: iv }, k, b.slice(32)); });
+    });
+  }
+  function save(data, name, type) {
+    var url = URL.createObjectURL(new Blob([data], { type: type })), a = document.createElement('a');
+    a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var pw = document.getElementById('pw').value.trim();
+    if (!buttons.length) return;
+    status.textContent = 'Checking the password…';
+    open(buttons[buttons.length - 1].dataset.enc, pw).then(function () {
+      password = pw; buttons.forEach(function (b) { b.disabled = false; });
+      status.textContent = 'Unlocked. Choose a file to download.';
+    }, function (err) {
+      status.textContent = err && err.message === 'fetch' ? 'The files could not be loaded. Please try again.' : 'That password is not correct. Please check the email with the password, or write to pellapressbooks@gmail.com.';
+    });
+  });
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (!password) return;
+      var label = b.textContent; b.disabled = true; b.textContent = 'Decrypting…';
+      open(b.dataset.enc, password).then(function (data) { save(data, b.dataset.name, b.dataset.type); }, function () { status.textContent = 'The download failed. Please try again.'; })
+        .then(function () { b.disabled = false; b.textContent = label; });
+    });
+  });
+})();
+</script>
+
+</main>
+
+<footer style="background: #011F5B; color: #E8ECF4; border-top: 4px solid #990000; font-size: 15px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 28px; display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 2 1 300px; display: flex; flex-direction: column; gap: 6px">
+<a href="https://www.seas.upenn.edu/" style="align-self: flex-start; margin-bottom: 12px; display: block"><img src="../../images/penn-engineering-white.png" alt="Penn Engineering, University of Pennsylvania" width="164" height="56" style="height: 56px; width: auto; display: block"></a>
+<span>George J. Pappas, Ph.D.</span>
+<span>Amy Gutmann Hall, Room 538C</span>
+<span>3333 Chestnut Street, Philadelphia, PA 19104</span>
+<span>(215) 898-9780 · <a href="mailto:pappasg@engineering.upenn.edu" style="color: #FFFFFF">pappasg@engineering.upenn.edu</a></span>
+</div>
+<div style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0 0 6px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #FFFFFF">Pages</h2>
+<a href="../../bio/" style="color: #E8ECF4">Bio</a>
+<a href="../../research/" style="color: #E8ECF4">Research</a>
+<a href="../../group/" style="color: #E8ECF4">Group</a>
+<a href="../../publications/" style="color: #E8ECF4">Publications</a>
+<a href="../../book/" style="color: #E8ECF4">Book</a>
+<a href="../../teaching/" style="color: #E8ECF4">Teaching</a>
+<a href="../../press/" style="color: #E8ECF4">Press</a>
+</div>
+<div style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0 0 6px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #FFFFFF">Elsewhere</h2>
+<a href="https://scholar.google.com/citations?user=Kia-4B0AAAAJ" style="color: #E8ECF4; display: flex; align-items: center; gap: 8px"><img src="../../images/icons/scholar.png" alt="" width="18" height="18" style="width: 18px; height: 18px">Google Scholar</a>
+<a href="https://www.linkedin.com/in/george-pappas-283a2710a/" style="color: #E8ECF4; display: flex; align-items: center; gap: 8px"><img src="../../images/icons/linkedin.png" alt="" width="18" height="18" style="width: 18px; height: 18px">LinkedIn</a>
+<a href="https://twitter.com/pappasg69" style="color: #E8ECF4; display: flex; align-items: center; gap: 8px"><img src="../../images/icons/x-white.png" alt="" width="18" height="18" style="width: 18px; height: 18px">X</a>
+<a href="https://orcid.org/0000-0001-9081-0637" style="color: #E8ECF4">ORCID</a>
+<a href="https://www.ese.upenn.edu/" style="color: #E8ECF4">Penn ESE</a>
+<a href="https://www.grasp.upenn.edu/" style="color: #E8ECF4">GRASP Laboratory</a>
+</div>
+<div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0 0 6px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #FFFFFF">Join the Group</h2>
+<span style="color: #E8ECF4">We welcome prospective Ph.D. students and postdocs interested in safe and trustworthy autonomy.</span>
+<a href="../../group/#join" style="color: #FFFFFF; font-weight: 600; margin-top: 4px">How to join →</a>
+</div>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 18px 32px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; border-top: 1px solid rgba(255,255,255,0.2)">
+<span>© 2027 George J. Pappas · University of Pennsylvania</span>
+<span>Last updated on January 1, 2027</span>
+</div>
+</footer>
+
+</div>
+<script src="../../assets/site.js?v=27c8cf05" defer></script>
+</body>
+</html>

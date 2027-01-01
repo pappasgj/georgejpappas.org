@@ -1,0 +1,19 @@
+{
+ "iterations": 600000,
+ "files": [
+  {
+   "name": "Pappas-LinearSystemsTheory-2027-Instructor.pdf",
+   "enc": "Pappas-LinearSystemsTheory-2027-Instructor.pdf.enc",
+   "label": "Instructor’s edition (PDF, with solutions)",
+   "size": "5.1 MB",
+   "type": "application/pdf"
+  },
+  {
+   "name": "Pappas-LinearSystems-Slides-LaTeX.zip",
+   "enc": "Pappas-LinearSystems-Slides-LaTeX.zip.enc",
+   "label": "Slide sources (LaTeX, all 26 lectures)",
+   "size": "538 KB",
+   "type": "application/zip"
+  }
+ ]
+}
