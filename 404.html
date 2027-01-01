@@ -110,6 +110,15 @@
 </footer>
 
 </div>
+<script>
+window.goatcounter={path:function(){return location.pathname},referrer:function(){var m=location.search.match(/[?&](?:src|ref|utm_source)=([^&#]+)/);return m?decodeURIComponent(m[1]):document.referrer}};
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||!window.goatcounter||!goatcounter.count)return;var h=a.href,n=null;
+ if(/zenodo\.org\/records\/23087184\/files/.test(h))n='download: book PDF (Zenodo)';else if(/doi\.org\/10\.5281\/zenodo\.23087184/.test(h))n='link: book DOI';
+ else if(/amazon\.com\/dp\/B0HNRN9N1B/.test(h))n='link: Amazon paperback';else if(/\/book\/slides\/[^/]+\.pdf$/.test(h))n='download: slides '+h.split('/').pop();
+ else if(/\.pdf$/i.test(h))n='download: '+h.split('/').pop();
+ if(n)goatcounter.count({path:n,title:n,event:true})});
+</script>
+<script data-goatcounter="https://georgejpappas.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="/assets/site.js?v=27c8cf05" defer></script>
 </body>
 </html>

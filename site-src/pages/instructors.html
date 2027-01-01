@@ -62,7 +62,7 @@
     if (!buttons.length) return;
     status.textContent = 'Checking the password…';
     open(buttons[buttons.length - 1].dataset.enc, pw).then(function () {
-      password = pw; buttons.forEach(function (b) { b.disabled = false; });
+      password = pw; buttons.forEach(function (b) { b.disabled = false; }); if (window.goatcounter && goatcounter.count) goatcounter.count({ path: 'instructor: unlocked', title: 'instructor: unlocked', event: true });
       status.textContent = 'Unlocked. Choose a file to download.';
     }, function (err) {
       status.textContent = err && err.message === 'fetch' ? 'The files could not be loaded. Please try again.' : 'That password is not correct. Please check the email with the password, or write to pellapressbooks@gmail.com.';
@@ -72,7 +72,7 @@
     b.addEventListener('click', function () {
       if (!password) return;
       var label = b.textContent; b.disabled = true; b.textContent = 'Decrypting…';
-      open(b.dataset.enc, password).then(function (data) { save(data, b.dataset.name, b.dataset.type); }, function () { status.textContent = 'The download failed. Please try again.'; })
+      open(b.dataset.enc, password).then(function (data) { save(data, b.dataset.name, b.dataset.type); if (window.goatcounter && goatcounter.count) goatcounter.count({ path: 'download: instructor ' + b.dataset.name, title: 'download: instructor ' + b.dataset.name, event: true }); }, function () { status.textContent = 'The download failed. Please try again.'; })
         .then(function () { b.disabled = false; b.textContent = label; });
     });
   });
